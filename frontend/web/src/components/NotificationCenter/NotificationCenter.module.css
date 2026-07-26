@@ -1,0 +1,16 @@
+.dropdown {
+  width: 320px;
+  max-height: 400px;
+  overflow-y: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.unread {
+  background: #f0f5ff;
+}
+
+.unread:hover {
+  background: #e6f7ff;
+}
