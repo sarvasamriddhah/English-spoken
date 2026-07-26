@@ -1,0 +1,19 @@
+{
+  "name": "English Fluency Platform",
+  "slug": "english-fluency",
+  "version": "1.0.0",
+  "assetBundlePatterns": [
+    "**/*"
+  ],
+  "platforms": [
+    "ios",
+    "android",
+    "web"
+  ],
+  "android": {
+    "package": "com.englishfluency.app"
+  },
+  "ios": {
+    "bundleIdentifier": "com.englishfluency.app"
+  }
+}
